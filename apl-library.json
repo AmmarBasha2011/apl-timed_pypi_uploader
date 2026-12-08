@@ -1,0 +1,20 @@
+{
+  "name": "timed_pypi_uploader",
+  "package": "timed-pypi-uploader",
+  "version": "1.0.0",
+  "title": "مكتبة timed_pypi_uploader — مكتبة timed_pypi_uploader للغة APL للغة APL",
+  "description": "مكتبة timed_pypi_uploader للغة APL. كلمات عربية للغة APL تلف حزمة timed_pypi_uploader.",
+  "entry": "timed_pypi_uploader_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "timed-pypi-uploader"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "timed_pypi_uploader"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-timed_pypi_uploader"
+}
